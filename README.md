@@ -67,6 +67,7 @@
 - [Caching at Netflix: The Hidden Microservice](https://www.youtube.com/watch?v=Rzdxgx3RC0Q) - Scott Mansfield
 - [System Design interview:  Distributed Cache](https://www.youtube.com/watch?v=iuqZvajTOyA)
 - [Caching in System Design Interviews](https://www.youtube.com/watch?v=1NngTUYPdpI) - Hello Interview
+- [How Valkey is revolutionizing caching](https://www.youtube.com/watch?v=jxmN7MwsPXY)
 
 # Memes
 
